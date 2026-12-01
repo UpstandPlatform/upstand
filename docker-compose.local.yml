@@ -2,7 +2,7 @@ name: ${COMPOSE_PROJECT_NAME:-upstand-local}
 
 services:
   postgres:
-    image: postgres:18-alpine
+    image: postgres:19-alpine
     labels:
       com.upstand.component: postgres
       com.upstand.platform: "true"
@@ -262,7 +262,7 @@ services:
       start_period: 30s
 
   redis:
-    image: redis:8.8-alpine
+    image: redis:8.12-alpine
     labels:
       com.upstand.component: redis
       com.upstand.platform: "true"
